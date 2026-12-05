@@ -11,3 +11,7 @@
 # Por quê: no Windows o git trocava para CRLF e o pacote saía com CRLF.
 # Os capítulos (*.md) ficam de fora de propósito: não mexer nos textos.
 ui/*.html text eol=lf
+
+# Os arquivos .inc do motor sao codigo C (05/12/2026).
+# Por que: sem esta linha o GitHub mostra a linguagem como Pawn.
+*.inc linguist-language=C
